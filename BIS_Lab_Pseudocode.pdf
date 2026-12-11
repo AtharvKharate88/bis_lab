@@ -1,0 +1,243 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [6 0 R 8 0 R 10 0 R 12 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3900 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+0.09 0.28 0.43 rg 0 834 595 8 re f
+0.08 0.2 0.32 rg BT /F2 20 Tf 1 0 0 1 36 806 Tm (BIS LAB | General Pseudocode) Tj ET
+0.31 0.38 0.44 rg BT /F1 10 Tf 1 0 0 1 36 786 Tm (Exam revision  /  Based on handwritten notes) Tj ET
+0.09 0.28 0.43 rg BT /F2 14 Tf 1 0 0 1 36 756 Tm (01 / Genetic Algorithm \(GA\)) Tj ET
+0.95 0.97 0.98 rg 36 498 523 245 re f
+0.18 0.44 0.59 rg 36 498 3 245 re f
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 725 Tm (GA\(\):) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 710 Tm (    Initialize a random population of solutions) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 695 Tm (    Define fitness function) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 680 Tm (    for each generation:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 665 Tm (        Evaluate fitness of each individual) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 650 Tm (        Initialize empty new population) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 635 Tm (        while new population is not full:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 620 Tm (            Select parents based on fitness) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 605 Tm (            Perform crossover to generate offspring) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 590 Tm (            Perform mutation on offspring) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 575 Tm (            Add offspring to new population) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 560 Tm (        Replace old population with new population) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 545 Tm (        Evaluate fitness of new population) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 530 Tm (        Update best solution found so far) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 515 Tm (    Return best solution) Tj ET
+0.09 0.28 0.43 rg BT /F2 14 Tf 1 0 0 1 36 470 Tm (02 / Particle Swarm Optimization \(PSO\)) Tj ET
+0.95 0.97 0.98 rg 36 167 523 290 re f
+0.18 0.44 0.59 rg 36 167 3 290 re f
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 439 Tm (PSO\(\):) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 424 Tm (    Initialize random particle positions and velocities) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 409 Tm (    Define fitness function) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 394 Tm (    Initialize pBest from each particle's initial position) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 379 Tm (    Initialize gBest from all pBest values using fitness) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 364 Tm (    for each iteration:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 349 Tm (        for each particle:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 334 Tm (            Calculate fitness of current position) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 319 Tm (            if current solution is better than pBest:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 304 Tm (                Update pBest) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 289 Tm (            if pBest is better than gBest:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 274 Tm (                Update gBest) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 259 Tm (        for each particle:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 244 Tm (            Update velocity using pBest and gBest) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 229 Tm (            Update position using velocity) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 214 Tm (            Ensure position is within valid limits) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 199 Tm (    Evaluate final positions and update pBest and gBest) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 184 Tm (    Return gBest) Tj ET
+0.72 0.78 0.82 rg 36 42 523 0.6 re f
+0.31 0.38 0.44 rg BT /F1 9 Tf 1 0 0 1 36 25 Tm (Seven bio-inspired algorithms) Tj ET
+0.31 0.38 0.44 rg BT /F1 9 Tf 1 0 0 1 525 25 Tm (1 / 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3486 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+0.09 0.28 0.43 rg 0 834 595 8 re f
+0.08 0.2 0.32 rg BT /F2 20 Tf 1 0 0 1 36 806 Tm (BIS LAB | General Pseudocode) Tj ET
+0.31 0.38 0.44 rg BT /F1 10 Tf 1 0 0 1 36 786 Tm (Exam revision  /  Based on handwritten notes) Tj ET
+0.09 0.28 0.43 rg BT /F2 14 Tf 1 0 0 1 36 756 Tm (03 / Ant Colony Optimization \(ACO\)) Tj ET
+0.95 0.97 0.98 rg 36 513 523 230 re f
+0.18 0.44 0.59 rg 36 513 3 230 re f
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 725 Tm (ACO\(\):) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 710 Tm (    Initialize pheromone levels) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 695 Tm (    Initialize number of ants and iterations) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 680 Tm (    Define fitness function) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 665 Tm (    Initialize best solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 650 Tm (    for each iteration:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 635 Tm (        for each ant:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 620 Tm (            Construct solution using pheromone and heuristic info) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 605 Tm (            Evaluate fitness of solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 590 Tm (            if solution is better than best:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 575 Tm (                Update best solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 560 Tm (        Evaporate all existing pheromones) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 545 Tm (        Deposit pheromones based on solution quality) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 530 Tm (    Return best solution) Tj ET
+0.09 0.28 0.43 rg BT /F2 14 Tf 1 0 0 1 36 485 Tm (04 / Cuckoo Search Optimization \(CSO\)) Tj ET
+0.95 0.97 0.98 rg 36 227 523 245 re f
+0.18 0.44 0.59 rg 36 227 3 245 re f
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 454 Tm (CSO\(\):) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 439 Tm (    Initialize random population of nests) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 424 Tm (    Define fitness function) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 409 Tm (    Initialize abandonment probability Pa) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 394 Tm (    Evaluate initial nests and store best solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 379 Tm (    for each iteration:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 364 Tm (        Generate new solution using Levy flight) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 349 Tm (        Calculate fitness of new solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 334 Tm (        Select random existing nest) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 319 Tm (        if new solution is better than selected nest:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 304 Tm (            Replace selected nest with new solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 289 Tm (        Abandon a fraction Pa of worst nests) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 274 Tm (        Generate new nests to replace them) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 259 Tm (        Evaluate new nests and update best solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 244 Tm (    Return best solution) Tj ET
+0.72 0.78 0.82 rg 36 42 523 0.6 re f
+0.31 0.38 0.44 rg BT /F1 9 Tf 1 0 0 1 36 25 Tm (Seven bio-inspired algorithms) Tj ET
+0.31 0.38 0.44 rg BT /F1 9 Tf 1 0 0 1 525 25 Tm (2 / 4) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 3928 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+0.09 0.28 0.43 rg 0 834 595 8 re f
+0.08 0.2 0.32 rg BT /F2 20 Tf 1 0 0 1 36 806 Tm (BIS LAB | General Pseudocode) Tj ET
+0.31 0.38 0.44 rg BT /F1 10 Tf 1 0 0 1 36 786 Tm (Exam revision  /  Based on handwritten notes) Tj ET
+0.09 0.28 0.43 rg BT /F2 14 Tf 1 0 0 1 36 756 Tm (05 / Grey Wolf Optimizer \(GWO\)) Tj ET
+0.95 0.97 0.98 rg 36 483 523 260 re f
+0.18 0.44 0.59 rg 36 483 3 260 re f
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 725 Tm (GWO\(\):) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 710 Tm (    Initialize random population of wolves) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 695 Tm (    Define fitness function) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 680 Tm (    Evaluate fitness of wolves) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 665 Tm (    Select Alpha, Beta and Delta wolves) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 650 Tm (    for each iteration:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 635 Tm (        Decrease control parameter a from 2 to 0) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 620 Tm (        for each wolf:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 605 Tm (            Calculate A and C for each of the three leaders) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 590 Tm (            Calculate distance from Alpha, Beta and Delta) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 575 Tm (            Calculate position using each of the three leaders) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 560 Tm (            Update position by averaging the three positions) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 545 Tm (            Ensure position is within valid limits) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 530 Tm (        Evaluate fitness of wolves) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 515 Tm (        Update Alpha, Beta and Delta and store best Alpha) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 500 Tm (    Return best Alpha solution) Tj ET
+0.09 0.28 0.43 rg BT /F2 14 Tf 1 0 0 1 36 455 Tm (06 / Parallel Cellular Algorithm \(PCA\)) Tj ET
+0.95 0.97 0.98 rg 36 167 523 275 re f
+0.18 0.44 0.59 rg 36 167 3 275 re f
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 424 Tm (PCA\(\):) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 409 Tm (    Initialize grid with random solutions) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 394 Tm (    Define fitness function) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 379 Tm (    for each iteration:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 364 Tm (        for each cell in parallel:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 349 Tm (            Identify neighbouring cells) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 334 Tm (            Select best solution among cell and its neighbours) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 319 Tm (            Generate new solution using local best) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 304 Tm (            Perform mutation) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 289 Tm (            Repair solution if constraints are violated) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 274 Tm (            Evaluate fitness of new solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 259 Tm (            if new solution is better than local best:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 244 Tm (                Store new solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 229 Tm (            else:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 214 Tm (                Retain local best solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 199 Tm (        Update all cells simultaneously) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 184 Tm (    Return best solution from grid) Tj ET
+0.72 0.78 0.82 rg 36 42 523 0.6 re f
+0.31 0.38 0.44 rg BT /F1 9 Tf 1 0 0 1 36 25 Tm (Seven bio-inspired algorithms) Tj ET
+0.31 0.38 0.44 rg BT /F1 9 Tf 1 0 0 1 525 25 Tm (3 / 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 3632 >>
+stream
+1 1 1 rg 0 0 595 842 re f
+0.09 0.28 0.43 rg 0 834 595 8 re f
+0.08 0.2 0.32 rg BT /F2 20 Tf 1 0 0 1 36 806 Tm (BIS LAB | General Pseudocode) Tj ET
+0.31 0.38 0.44 rg BT /F1 10 Tf 1 0 0 1 36 786 Tm (Exam revision  /  Based on handwritten notes) Tj ET
+0.09 0.28 0.43 rg BT /F2 14 Tf 1 0 0 1 36 756 Tm (07 / Gene Expression Algorithm \(GEA\)) Tj ET
+0.95 0.97 0.98 rg 36 468 523 275 re f
+0.18 0.44 0.59 rg 36 468 3 275 re f
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 725 Tm (GEA\(\):) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 710 Tm (    Initialize population of chromosomes) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 695 Tm (    Define gene expression and fitness function) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 680 Tm (    for each generation:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 665 Tm (        Express chromosomes as actual solutions) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 650 Tm (        Evaluate fitness of each solution) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 635 Tm (        Preserve best chromosome in new population) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 620 Tm (        while new population is not full:) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 605 Tm (            Select two parents based on fitness) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 590 Tm (            Perform crossover to generate offspring) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 575 Tm (            Perform mutation on offspring) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 560 Tm (            Add offspring to new population) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 545 Tm (        Replace old population with new population) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 530 Tm (        Express and evaluate new population) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 515 Tm (        Update best chromosome) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 500 Tm (    Express best chromosome) Tj ET
+0.1 0.16 0.22 rg BT /F3 11 Tf 1 0 0 1 48 485 Tm (    Return best solution) Tj ET
+0.09 0.28 0.43 rg BT /F2 14 Tf 1 0 0 1 36 440 Tm (Reusable prompt for any application) Tj ET
+0.95 0.97 0.98 rg 36 236 523 190 re f
+0.18 0.44 0.59 rg 36 236 3 190 re f
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 405 Tm (Using the general pseudocode in this PDF, write the algorithm for:) Tj ET
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 389 Tm (Algorithm: [GA / PSO / ACO / CSO / GWO / PCA / GEA]) Tj ET
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 373 Tm (Application: [Enter the application or full problem statement]) Tj ET
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 357 Tm (Keep the same structure, sequence, indentation and simple wording.) Tj ET
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 341 Tm (Replace only the application-specific solution representation, fitness,) Tj ET
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 325 Tm (initialization, update operations, constraints and final output. For) Tj ET
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 309 Tm (ACO, specify heuristic and pheromone choices; for GEA, specify expression.) Tj ET
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 293 Tm (If PCA is a simulation, use state transition rules and parallel updates) Tj ET
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 277 Tm (instead of unnecessary fitness or mutation. Correct only essential errors.) Tj ET
+0.1 0.16 0.22 rg BT /F1 11 Tf 1 0 0 1 48 261 Tm (Return only one compact exam-ready pseudocode block, not full code.) Tj ET
+0.72 0.78 0.82 rg 36 42 523 0.6 re f
+0.31 0.38 0.44 rg BT /F1 9 Tf 1 0 0 1 36 25 Tm (Seven bio-inspired algorithms) Tj ET
+0.31 0.38 0.44 rg BT /F1 9 Tf 1 0 0 1 525 25 Tm (4 / 4) Tj ET
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000135 00000 n 
+0000000205 00000 n 
+0000000280 00000 n 
+0000000348 00000 n 
+0000000494 00000 n 
+0000004445 00000 n 
+0000004591 00000 n 
+0000008128 00000 n 
+0000008276 00000 n 
+0000012256 00000 n 
+0000012404 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+16088
+%%EOF
